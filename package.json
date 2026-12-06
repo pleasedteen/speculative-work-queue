@@ -1,0 +1,20 @@
+{
+  "name": "parser-compat-queue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local persistent queue for running parser compatibility cases across independent workers",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "queue": "npm run build --silent && node --no-warnings dist/src/server.js",
+    "worker": "npm run build --silent && node --no-warnings dist/src/worker.js",
+    "verify": "npm run build --silent && node --no-warnings dist/scripts/verify.js",
+    "test": "npm run verify"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.9.2"
+  }
+}

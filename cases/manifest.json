@@ -1,0 +1,5 @@
+{
+  "fast": "fast.ts",
+  "slow-parser": "slow-parser.ts",
+  "gated-parser": "gated-parser.ts"
+}
